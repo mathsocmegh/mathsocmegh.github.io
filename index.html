@@ -1,62 +1,246 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mathematical Society of Meghalaya</title>
-  <link rel="icon" href="assets/logo.png">
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 16px 16px 140px;
-      box-sizing: border-box;
-      background: linear-gradient(#ffffff, #f1f5f3);
-      color: #1c2522;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      position: relative;
-      overflow-x: hidden;
-    }
-    h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-weight: normal;
-      font-size: clamp(1.8rem, 5vw, 2.8rem);
-      margin: 0 0 12px;
-    }
-    .soon {
-      display: inline-block;
-      background: #1f5c4a;
-      color: #ffffff;
-      padding: 8px 20px;
-      border-radius: 999px;
-      font-size: 1rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-    p { color: #56625e; margin: 0; }
-    svg {
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      width: 100%;
-      height: 120px;
-    }
-  </style>
+  <meta name="description" content="Official website of the Mathematical Society of Meghalaya">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Mathematical Society of Meghalaya</h1>
-  <div class="soon">Coming soon</div>
-  <p>Our website is on its way.</p>
 
-  <svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-    <path fill="#d9e6df" d="M0 60 C200 15 360 25 540 55 C720 85 860 20 1040 25 C1220 30 1340 65 1440 55 V120 H0Z"/>
-    <path fill="#bcd4c7" d="M0 90 C220 60 420 72 640 86 C860 100 1040 66 1240 74 C1340 78 1400 86 1440 84 V120 H0Z"/>
-  </svg>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="assets/logo/logo.png" alt="Society logo">
+        <span class="brand-text">
+          <span class="brand-name">Mathematical Society of Meghalaya</span>
+          <span class="brand-motto">Think, Solve and Grow</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+
+   <div class="ticker">
+  <div class="container ticker-inner">
+    <span class="ticker-label">Upcoming</span>
+    <div class="ticker-window">
+      <div class="ticker-track">
+        <a href="#events" class="ticker-item"><span class="ticker-date">21 Dec 2026</span><strong>Official Launch of the Society Website and Magazine</strong> &middot; Shillong College, Shillong</a>
+        <a href="#events" class="ticker-item"><span class="ticker-date">19 Jul 2027</span><strong>CIMPA School: Flavors of Representation Theory</strong> &middot; North-Eastern Hill University, Shillong</a>
+      </div>
+      <div class="ticker-track" aria-hidden="true">
+        <a href="#events" class="ticker-item"><span class="ticker-date">21 Dec 2026</span><strong>Official Launch of the Society Website and Magazine</strong> &middot; Shillong College, Shillong</a>
+        <a href="#events" class="ticker-item"><span class="ticker-date">19 Jul 2027</span><strong>CIMPA School: Flavors of Representation Theory</strong> &middot; North-Eastern Hill University, Shillong</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <section class="hero">
+      <div class="container">
+        <h1>Mathematical Society of Meghalaya</h1>
+        <p class="hero-reg">A Registered Society under the Meghalaya Societies Registration Act, XII of 1983</p>
+        <span class="pill reg-pill">Reg. No. MLRS/2025/00048 of 2025</span>
+        <div class="btn-row">
+          <a href="membership.html" class="btn btn-primary">Become a Member</a>
+          <a href="#events" class="btn btn-outline">Upcoming Events</a>
+          <a href="publications.html" class="btn btn-primary">Society Magazine</a>
+        </div>
+      </div>
+    </section>
+
+        <section class="section">
+  <div class="container about-split">
+    <div class="about-logo">
+      <img src="assets/logo/logo.png" alt="Logo of the Mathematical Society of Meghalaya">
+    </div>
+    <div class="about-text">
+      <div class="section-title">
+        <h2>About the Society</h2>
+      </div>
+      <p>The Mathematical Society of Meghalaya is a community of mathematicians, educators, researchers and students dedicated to the advancement of mathematics in the state. The Society seeks to foster a deeper appreciation of the subject, not merely as a discipline of calculation, but as a way of reasoning that underpins science, technology and everyday life.</p>
+      <p>Established in September 2024 at Shillong College, the Society organises lectures, seminars, workshops and competitions, and publishes journals and newsletters that showcase mathematical work from the region. It is equally committed to nurturing talent among students and supporting teachers in the effective teaching of mathematics.</p>
+      <p>The Society welcomes all who share an interest in mathematics, whether as learners, teachers or researchers, to join in its endeavour to think, solve and grow.</p>
+      <div class="about-btn mt-2">
+        <a href="about.html" class="btn btn-dark">Read Our Story</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+          <section class="section section-alt" id="aims">
+      <div class="container">
+        <div class="section-title">
+          <h2>Aims and Objectives</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card aims-card">
+            <h3>Aims</h3>
+            <ol class="aim-list">
+              <li>To advance and promote the study and research of Mathematics in Meghalaya.</li>
+              <li>To popularize Mathematics through workshops, seminars, symposia, and competitions.</li>
+              <li>To publish journals, bulletins, and other periodicals aimed at enhancing mathematical knowledge.</li>
+              <li>To secure and manage funds for the promotion of mathematical education and research.</li>
+            </ol>
+          </div>
+          <div class="card aims-card">
+            <h3>Objectives</h3>
+            <ol class="aim-list">
+              <li>To organize an annual congress or conference of members to review and streamline the Society&rsquo;s activities.</li>
+              <li>To identify and nurture mathematical talents among students and encourage teachers in the effective teaching of Mathematics.</li>
+              <li>To eradicate Mathematics phobia and cultivate interest in the subject.</li>
+              <li>The Society shall remain completely aloof from all political activities.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    
+        <section class="section section-alt" id="notifications">
+  <div class="container prose">
+    <div class="section-title">
+      <h2>Notifications</h2>
+    </div>
+    <ul class="notice-list compact">
+      <li class="notice">
+        <span class="notice-date">17 Dec 2026</span>
+        <div class="notice-body">
+          <a href="https://www.imsc.res.in/~nbhm/" target="_blank" rel="noopener">NBHM Master's and Doctoral Scholarship Examination 2027: last date to apply is 1 January 2027</a>
+          <span class="tag tag-important">Important</span>
+          <p>Apply online by 11:59 pm on 1 January 2027. Admit cards will be available from 10 January 2027, and the written test is on Saturday, 30 January 2027, from 10:30 am to 1:30 pm. <a href="https://www.imsc.res.in/~nbhm/ST_current/advert.pdf" target="_blank" rel="noopener">Read the official notice</a>.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+        <section class="section" id="events">
+  <div class="container">
+    <div class="section-title">
+      <h2>Events</h2>
+    </div>
+
+    <div class="grid-2">
+
+      <!-- Upcoming Events -->
+      <div>
+        <h3 class="sub-heading">Upcoming</h3>
+
+                <article class="event-mini">
+          <div class="date-badge">
+            <span class="day">21</span>
+            <span class="month">Dec</span>
+          </div>
+          <div>
+            <h3>Official Launch of the Society Website and Magazine</h3>
+            <p class="meta">
+              21 December 2026 &middot; Shillong College, Shillong
+            </p>
+          </div>
+        </article>
+
+        <article class="event-mini">
+          <div class="date-badge">
+            <span class="day">19</span>
+            <span class="month">Jul</span>
+          </div>
+          <div>
+            <h3>CIMPA School: Flavors of Representation Theory</h3>
+            <p class="meta">
+              19 &ndash; 30 July 2027 &middot; North-Eastern Hill University, Shillong
+            </p>
+            <p class="meta">
+              <strong>Deadline for registration: 19 March 2027</strong> &middot;
+              <a href="https://cimpanehu.github.io/fort2027" target="_blank" rel="noopener">Details and registration</a>
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Past Events -->
+      <div>
+        <h3 class="sub-heading">Past</h3>
+
+                    <a href="gallery.html#pi-day-2026" class="event-mini event-link">
+              <div class="date-badge past"><span class="day">14</span><span class="month">Mar</span></div>
+              <div>
+                <h3>Pi Day Celebration 2026</h3>
+                <p class="meta">14 March 2026 &middot; Shillong College, Shillong</p>
+                <span class="event-more">View photos &rarr;</span>
+              </div>
+            </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+   
+
+   
+
+  </main>
+
+     <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <div class="footer-brand">
+          <img src="assets/logo/logo.png" alt="Society logo">
+          <span>Mathematical Society of Meghalaya</span>
+        </div>
+        <p class="footer-motto">Think, Solve and Grow</p>
+        <p>Promoting teaching, learning and research of mathematics in Meghalaya.</p>
+      </div>
+      <div>
+        <h4>Useful Links</h4>
+        <ul class="footer-links">
+          <li><a href="https://nehu.ac.in" target="_blank" rel="noopener">North-Eastern Hill University</a></li>
+          <li><a href="https://www.indianmathsociety.org.in" target="_blank" rel="noopener">The Indian Mathematical Society</a></li>
+          <li><a href="https://nbhm.dae.gov.in" target="_blank" rel="noopener">National Board for Higher Mathematics</a></li>
+          <li><a href="https://www.ncmath.org" target="_blank" rel="noopener">National Centre for Mathematics &ndash; Advanced Instructional Schools</a></li>
+          <li><a href="https://www.ams.org" target="_blank" rel="noopener">American Mathematical Society</a></li>
+          <li><a href="https://euromathsoc.org" target="_blank" rel="noopener">European Mathematical Society</a></li>
+          <li><a href="https://www.cimpa.info" target="_blank" rel="noopener">International Centre for Pure and Applied Mathematics (CIMPA)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li>Lower Rynjah, Behind Industrial Training School,<br>Shillong, Meghalaya, India &ndash; 793006</li>
+          <li><a href="tel:+918414033829">+91 84140 33829</a></li>
+          <li><a href="mailto:mathematicalsocietyofmeghalaya@gmail.com">mathematicalsocietyofmeghalaya@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Mathematical Society of Meghalaya. All rights reserved.
+      <span class="footer-credit">Site developed and maintained by <a href="https://github.com/rg-io" target="_blank" rel="noopener">rg-io</a></span>
+    </div>
+  </footer>
+
+  
+
+  <script src="js/main.js"></script>
 </body>
 </html>

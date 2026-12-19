@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unveiling | Mathematical Society of Meghalaya</title>
+    <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; overflow: hidden; background: #3a0610; font-family: Arial, Helvetica, sans-serif; }
+    .site { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; background: #fff; pointer-events: none; }
+    .curtain { position: fixed; inset: 0; z-index: 10; overflow: hidden; }
+    .panel { position: absolute; top: 0; bottom: 0; width: 50.5%; background: linear-gradient(180deg, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0) 75%, rgba(0, 0, 0, 0.4)), repeating-linear-gradient(90deg, #4f0812 0, #7e1422 2.5%, #a8263a 5%, #7e1422 7.5%, #4f0812 10%); transition: transform 2.8s cubic-bezier(0.7, 0, 0.25, 1) 0.4s; }
+    .panel::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22px; background: repeating-linear-gradient(90deg, #daa636 0 5px, #9c7224 5px 8px); box-shadow: 0 -3px 0 #daa636; }
+    .left { left: 0; box-shadow: inset -18px 0 30px rgba(0, 0, 0, 0.45); }
+    .right { right: 0; box-shadow: inset 18px 0 30px rgba(0, 0, 0, 0.45); }
+    .valance { position: absolute; top: 0; left: 0; right: 0; height: clamp(50px, 9vh, 90px); z-index: 1; background: repeating-linear-gradient(90deg, #5c0a16 0, #94202f 3%, #5c0a16 6%); border-bottom: 6px double #daa636; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5); transition: transform 1.2s ease 2.4s; }
+    .content { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 6rem 1.5rem 3rem; color: #fff; background: radial-gradient(ellipse at center, rgba(20, 0, 5, 0.45), rgba(20, 0, 5, 0) 60%); transition: opacity 0.5s; }
+    .content img { width: clamp(120px, 15vw, 200px); border-radius: 50%; box-shadow: 0 0 0 4px #daa636, 0 12px 40px rgba(0, 0, 0, 0.5); margin-bottom: 1.5rem; }
+    .kicker { color: #f3d27a; font-family: Arial, Helvetica, sans-serif; font-size: clamp(0.8rem, 1.3vw, 1rem); font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.9rem; }
+    h1 { font-family: Charter, 'Bitstream Charter', Georgia, 'Times New Roman', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; font-size: clamp(2.2rem, 5vw, 3.9rem); max-width: 20ch; text-shadow: 0 3px 18px rgba(0, 0, 0, 0.5); }
+    .date { color: #f1e4c3; font-size: clamp(1rem, 2vw, 1.4rem); margin-top: 0.9rem; }
+    button { margin-top: 2.2rem; padding: 1rem 2.5rem; border: none; border-radius: 999px; background: #daa636; color: #1a1f33; font-family: Arial, Helvetica, sans-serif; font-size: clamp(1.05rem, 1.6vw, 1.25rem); font-weight: 600; letter-spacing: 0.02em; cursor: pointer; animation: pulse 2.2s ease-in-out infinite; }
+    button:hover { background: #f3d27a; }
+    .curtain.open { pointer-events: none; }
+    .curtain.open .content { opacity: 0; }
+    .curtain.open .left { transform: translateX(-102%); }
+    .curtain.open .right { transform: translateX(102%); }
+    .curtain.open .valance { transform: translateY(-110%); }
+    .confetti { position: fixed; inset: 0; z-index: 20; pointer-events: none; overflow: hidden; }
+    .confetti span { position: absolute; top: -20px; width: 10px; height: 15px; border-radius: 2px; opacity: 0; animation: fall linear forwards; }
+    @keyframes pulse { 0%, 100% { box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45), 0 0 0 0 rgba(218, 166, 54, 0.6); } 50% { box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45), 0 0 0 14px rgba(218, 166, 54, 0); } }
+    @keyframes fall { 0% { opacity: 1; transform: translate(0, 0) rotate(0deg); } 100% { opacity: 1; transform: translate(var(--drift), 110vh) rotate(720deg); } }
+  </style>
+</head>
+<body>
+
+  <iframe class="site" src="https://www.mathsocmegh.com" title="Mathematical Society of Meghalaya website" tabindex="-1"></iframe>
+
+  <div class="curtain">
+    <div class="panel left"></div>
+    <div class="panel right"></div>
+    <div class="valance"></div>
+    <div class="content">
+      <img src="assets/logo/logo.png" alt="Society logo">
+      <p class="kicker">Mathematical Society of Meghalaya</p>
+      <h1>Official Launch of the Society Website</h1>
+      <p class="date">21 December 2026 &middot; Shillong College, Shillong</p>
+      <button type="button">Unveil the Website</button>
+    </div>
+  </div>
+
+   <script>
+    var siteUrl = 'https://www.mathsocmegh.com/';
+    var curtain = document.querySelector('.curtain');
+    var button = document.querySelector('button');
+    var gone = false;
+    button.focus();
+
+    var goToSite = function () {
+      if (gone) return;
+      gone = true;
+      window.location.replace(siteUrl);
+    };
+
+    var confetti = function () {
+      var colours = ['#daa636', '#f3d27a', '#ffffff', '#252b45', '#b8862b'];
+      var box = document.createElement('div');
+      var total = 120;
+      var landed = 0;
+      box.className = 'confetti';
+      for (var i = 0; i < total; i++) {
+        var piece = document.createElement('span');
+        piece.style.left = Math.random() * 100 + '%';
+        piece.style.background = colours[i % colours.length];
+        piece.style.setProperty('--drift', (Math.random() * 240 - 120) + 'px');
+        piece.style.animationDelay = (0.3 + Math.random() * 0.4) + 's';
+        piece.style.animationDuration = (1.3 + Math.random() * 0.5) + 's';
+        piece.addEventListener('animationend', function () {
+          landed++;
+          if (landed === total) goToSite();
+        });
+        box.appendChild(piece);
+      }
+      document.body.appendChild(box);
+    };
+
+    var unveil = function () {
+      if (curtain.classList.contains('open')) return;
+      curtain.classList.add('open');
+      confetti();
+      setTimeout(goToSite, 4000);
+    };
+
+    button.addEventListener('click', unveil);
+    document.addEventListener('keydown', function (e) {
+      if (['Enter', ' ', 'ArrowRight', 'PageDown'].indexOf(e.key) !== -1) {
+        e.preventDefault();
+        unveil();
+      }
+    });
+  </script>
+
+
+</body>
+</html>
